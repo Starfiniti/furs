@@ -146,8 +146,8 @@ importers:
         specifier: 1.0.0
         version: 1.0.0(ajv@8.20.0)
       node-forge:
-        specifier: 1.4.0
-        version: 1.4.0
+        specifier: 1.4.4
+        version: 1.4.4
 
   packages/persistence-postgres:
     dependencies:
@@ -354,8 +354,8 @@ packages:
     resolution: {integrity: sha512-t7hw9pI+WvuwNJXwk5zVHpyhIqzg2qTlklJOf0mVxGSbe3Fp2VieZcduNYjaLDoy6p9uGpQEGWG87WpMKlNq8g==}
     engines: {node: '>=8'}
 
-  node-forge@1.4.0:
-    resolution: {integrity: sha512-LarFH0+6VfriEhqMMcLX2F7SwSXeWwnEAJEsYm5QKWchiVYVvJyV9v7UDvUv+w5HO23ZpQTXDv/GxdDdMyOuoQ==}
+  node-forge@1.4.4:
+    resolution: {integrity: sha512-T6VRRpF3+czIGcXW/LOeoD7Ej28d8CF1UMEAbJyJRUtYMvyXAgxUPW2kbUibumvV9LiUQAznJOFyeYclzSJMMg==}
     engines: {node: '>= 6.13.0'}
 
   on-exit-leak-free@2.1.2:
@@ -739,7 +739,7 @@ snapshots:
     dependencies:
       p-locate: 4.1.0
 
-  node-forge@1.4.0: {}
+  node-forge@1.4.4: {}
 
   on-exit-leak-free@2.1.2: {}
 
